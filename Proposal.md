@@ -23,8 +23,7 @@ This is the homepage/landing page of our application. Here, the user gets the op
 <img width="601" alt="Screenshot 2024-10-21 171426 (1)" src="https://github.com/user-attachments/assets/bb371f50-eb8a-4881-8c79-213a127d079e">
 
 This is the signup page where the user could sign in to our web application by providing his name, Facebook ID, and email ID. 
-
-<img width="718" alt="Output page" src="Output_page.png">
+![Ouput](Output_page.png)
 
 
 Once the user is signed in, they will be able to view the travel journal that our application has created using his Facebook photos and it’s corresponding timeline. The user will also have the option to edit these and can also save and download it. 
