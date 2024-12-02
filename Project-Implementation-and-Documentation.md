@@ -1,17 +1,17 @@
-#Snap Voyage
+# Snap Voyage
 
-##Group members
+## Group members
 
-###App Purpose
+### App Purpose
 
-###Our Work
+### Our Work
 
-####Backend
+#### Backend
 
-####Frontend
+#### Frontend
 
 
-###End Results
+### End Results
 
 
 
