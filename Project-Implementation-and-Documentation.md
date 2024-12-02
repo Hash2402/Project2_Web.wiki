@@ -1,6 +1,13 @@
 # Snap Voyage
 
-## Group members
+## Group number-4
+
+
+### Sreeraj Anoopraj Sreekala 
+
+### Harsh Sharma  
+
+### Mihir Daka  
 
 ### App Purpose
 
@@ -10,6 +17,7 @@
 
 #### Frontend
 
+####Working
 
 ### End Results
 
