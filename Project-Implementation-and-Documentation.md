@@ -14,6 +14,26 @@
 
 The Photo-Based Travel Journal web app is designed to help users effortlessly document and relive their travel experiences by organizing and summarizing their photos. By leveraging the Google Vision API, the app analyses images from a user’s Facebook albums to detect landmarks, locations, activities, and objects. It automatically arranges the photos into a chronological timeline, generating personalized travel stories with detailed captions and maps of where the photos were taken. Users can customize their travel journal, add descriptions, and visualize it all as an interactive webpage, making it an ideal tool for travellers who want to showcase their adventures without the hassle of manual organization.
 
+## Description :
+### Major Files (Frontend) : 
+* App.js : This is the starting point of the code.
+* Login.js : This file holds the static content of the login page.This page further re directs to PinterestLoginButton.js
+* PinterestLoginButton.js: This file calls the backend code for authorizing the user with pinterest login.
+* Dashboard.js : Once authorized the user is prompted to this page which holds the users dashboard where the generated timeline will be shown.
+* Timeline.js : This file includes the logic for fetching pins and other grouped data from backend and show them on the forntend.
+* Collage.js : This file includes the logic for making photo collages and styling the timeline cards.
+*.env : This file holds app credentials.
+
+### Major Files (Backend) :
+* app.js : This file starts the backend code.
+* firebaseConfig.js : This file holds the firebase credentials for the project.
+* photoController.js : This file fetches data from pinterest and then passes this data first to visionController.js and then to openAiController.js.
+* VisionController.js : This file passes the pin to Google Vision API and gets the required outputs 
+* openaiController.js : This file uses openAI to generate required prompts for the project.
+* pinterestRoutes.js: This file routes the app to use the pinterestController.js file which in the end sends the data back to forntend.
+* .env : This file holds app credentials.
+
+
 ## Code Description
 
 ### Backend  : https://github.com/mihirdaka/snapvoyage-backend
