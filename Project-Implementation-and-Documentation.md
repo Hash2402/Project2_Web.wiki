@@ -1,5 +1,6 @@
 # Snap Voyage
 
+## Web Link https://snapvoyage-443602.uc.r.appspot.com/
 ## Group number-4
 
 
@@ -20,7 +21,7 @@ The Photo-Based Travel Journal web app is designed to help users effortlessly do
 ### Frontend : https://github.com/mihirdaka/snapvoyage-frontend
 
 ## Demo App Working
- Web Link https://snapvoyage-443602.uc.r.appspot.com/
+ 
  The user will login into the app using his credentials and, using the pinterest api, will fetch the photos from pinterest and the google vision api will detect the labels from the images and groupthem based on similar labels.Then,it will use the open AI api to create a description of each group and then create a collage showing all these collaged images and their descriptions.
 
 ## GAE issues and Datastore
