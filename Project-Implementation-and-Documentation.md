@@ -72,6 +72,10 @@ The above screenshots shows the GAE hosted website and analytics for both fornte
 
 
 ## End Results
+![Screenshot 2024-12-03 000255](https://github.com/user-attachments/assets/a82b23d0-6faf-4a72-ad3d-78709c1ebf71)
+![Screenshot 2024-12-03 000309](https://github.com/user-attachments/assets/02cc3c8f-1c1c-4616-8141-d57716055935)
+![Screenshot 2024-12-03 000326](https://github.com/user-attachments/assets/ba03b6e2-1ad5-4088-a18f-1669d99c651a)
+![Screenshot 2024-12-03 000345](https://github.com/user-attachments/assets/420bf251-9623-41af-87b1-cbf08a6af9de)
 
 
 
