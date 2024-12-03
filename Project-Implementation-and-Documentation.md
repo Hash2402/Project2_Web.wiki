@@ -3,17 +3,17 @@
 ## Web Link https://snapvoyage-443602.uc.r.appspot.com/
 ## Group number-4
 
-
+----
 ### Sreeraj Anoopraj Sreekala 
 
 ### Harsh Sharma  
 
 ### Mihir Daka  
-
+----
 ### Introduction and App Purpose
 
 The Photo-Based Travel Journal web app is designed to help users effortlessly document and relive their travel experiences by organizing and summarizing their photos. By leveraging the Google Vision API, the app analyses images from a user’s Facebook albums to detect landmarks, locations, activities, and objects. It automatically arranges the photos into a chronological timeline, generating personalized travel stories with detailed captions and maps of where the photos were taken. Users can customize their travel journal, add descriptions, and visualize it all as an interactive webpage, making it an ideal tool for travellers who want to showcase their adventures without the hassle of manual organization.
-
+----
 ## Description :
 ### Major Files (Frontend) : 
 * App.js : This is the starting point of the code.
@@ -33,17 +33,17 @@ The Photo-Based Travel Journal web app is designed to help users effortlessly do
 * pinterestRoutes.js: This file routes the app to use the pinterestController.js file which in the end sends the data back to forntend.
 * .env : This file holds app credentials.
 
-
+----
 ## Code Description
 
 ### Backend  : https://github.com/mihirdaka/snapvoyage-backend
 
 ### Frontend : https://github.com/mihirdaka/snapvoyage-frontend
-
+----
 ## Demo App Working
  
  The user will login into the app using his credentials and, using the pinterest api, will fetch the photos from pinterest and the google vision api will detect the labels from the images and groupthem based on similar labels.Then,it will use the open AI api to create a description of each group and then create a collage showing all these collaged images and their descriptions.
-
+----
 ## GAE issues and Datastore
 ### Datastore
 Firebase 
@@ -60,8 +60,16 @@ This creates a reference to a Firestore document within the pins collection. The
 
 2. await pinRef.set(pin);<br>
 This query writes data to the document referenced by pinRef. If the document already exists, it will be overwritten with the new data. The pin object, which contains details like created_at, description, image, id, and title, is saved to the Firestore document.
+----
+## GAE screenshots
+In this project we have deployed the backend and forntend on two different app engines for less complexity and optimization.
 
-## Java code classes 
+![Screenshot 2024-12-02 234842](https://github.com/user-attachments/assets/932feb1b-9e7f-42e6-9dda-c942665a93f5)
+![Screenshot 2024-12-02 234856](https://github.com/user-attachments/assets/2b999db7-6cb6-430c-b177-79582cf3e9b3)
+
+The above screenshots shows the GAE hosted website and analytics for both forntend and backend.
+ 
+
 
 ## End Results
 
