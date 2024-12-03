@@ -26,10 +26,10 @@ The Photo-Based Travel Journal web app is designed to help users effortlessly do
 
 ## GAE issues and Datastore
 ### Datastore
-1. const pinRef = db.collection('pins').doc(pin.id);
+1. const pinRef = db.collection('pins').doc(pin.id);<br>
 This creates a reference to a Firestore document within the pins collection. The document is identified by the pin.id, which is the unique ID for each pin. This is a "read" reference to the document that can later be used to read, write, or delete the document.
 
-2. await pinRef.set(pin);
+2. await pinRef.set(pin);<br>
 This query writes data to the document referenced by pinRef. If the document already exists, it will be overwritten with the new data. The pin object, which contains details like created_at, description, image, id, and title, is saved to the Firestore document.
 
 ## Java code classes 
