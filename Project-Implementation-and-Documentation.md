@@ -15,9 +15,9 @@ The Photo-Based Travel Journal web app is designed to help users effortlessly do
 
 ## Code Description
 
-### Backend
+### Backend  : https://github.com/mihirdaka/snapvoyage-backend
 
-### Frontend
+### Frontend : https://github.com/mihirdaka/snapvoyage-frontend
 
 ## Demo App Working
 
