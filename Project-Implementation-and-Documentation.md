@@ -12,7 +12,7 @@
 ----
 ### Introduction and App Purpose
 
-The Photo-Based Travel Journal web app is designed to help users effortlessly document and relive their travel experiences by organizing and summarizing their photos. By leveraging the Google Vision API, the app analyses images from a user’s Facebook albums to detect landmarks, locations, activities, and objects. It automatically arranges the photos into a chronological timeline, generating personalized travel stories with detailed captions and maps of where the photos were taken. Users can customize their travel journal, add descriptions, and visualize it all as an interactive webpage, making it an ideal tool for travellers who want to showcase their adventures without the hassle of manual organization.
+The Photo-Based Travel Journal web app is designed to help users effortlessly document and relive their travel experiences by organizing and summarizing their photos. By leveraging the Google Vision API, the app analyses images from a user’s Pinterest Pins to detect landmarks, locations, activities, and objects. It automatically arranges the photos into a chronological timeline, generating personalized travel stories with detailed captions and maps of where the photos were taken. Users can customize their travel journal, add descriptions, and visualize it all as an interactive webpage, making it an ideal tool for travellers who want to showcase their adventures without the hassle of manual organization.
 ----
 ## Description :
 ### Major Files (Frontend) : 
