@@ -98,5 +98,7 @@ https://youtu.be/5673uL6_x2Y
 
 ![Screenshot 2024-12-03 004957](https://github.com/user-attachments/assets/8235ed59-ea13-46e2-80dc-5ed0824ba260)
 
+## Analytics Report
+[Analytics Report.pdf](https://github.com/user-attachments/files/18017601/Analytics.Report.pdf)
 
 
