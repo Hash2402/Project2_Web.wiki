@@ -50,10 +50,10 @@ The Photo-Based Travel Journal web app is designed to help users effortlessly do
 ----
 ## Demo App Working
  
- The user will login into the app using his credentials and, using the pinterest api, will fetch the photos from pinterest and the google vision api will detect the labels from the images and groupthem based on similar labels.Then,it will use the open AI api to create a description of each group and then create a collage showing all these collaged images and their descriptions.
+ The user will login into the app using  the pinterest authorized login option , The webapp will fetch the pins from pinterest and the google vision api will detect the labels from the images and groupthem based on similar labels.The WebApp will then use the open AI api to create a description of each group.Finally these grouped images in the form of a collage will be displayed along with description to the user.Each collage will have an option to view all the images which are similar.The user can copy the the Story and use one/all of the photos , share them on social media along with the copied story as per theri own wish.
 ----
 ## GAE issues and Datastore
-### Datastore
+## Datastore
 Firebase 
 #### Setup 
 In order to use Firebase with node application the first things that needs to be done is install the firebace module using command<br>npm install firebase-admin<br><br>
@@ -70,6 +70,11 @@ This creates a reference to a Firestore document within the pins collection. The
 This query writes data to the document referenced by pinRef. If the document already exists, it will be overwritten with the new data. The pin object, which contains details like created_at, description, image, id, and title, is saved to the Firestore document.
 #### Data Structure in Firebase
 ![Screenshot 2024-12-03 103134](https://github.com/user-attachments/assets/3c8a6da4-fc28-4b66-8ff8-071ac32ab5ac)
+<br>
+----
+### Datastore screenshots<br>
+ 
+![Screenshot 2024-12-04 172026](https://github.com/user-attachments/assets/a679cd7a-7584-4f9f-b6a2-0410748e885b)
 
 ----
 ## GAE screenshots
