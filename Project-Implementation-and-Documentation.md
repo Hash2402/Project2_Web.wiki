@@ -68,9 +68,8 @@ This creates a reference to a Firestore document within the pins collection. The
 
 2. await pinRef.set(pin);<br>
 This query writes data to the document referenced by pinRef. If the document already exists, it will be overwritten with the new data. The pin object, which contains details like created_at, description, image, id, and title, is saved to the Firestore document.
-#### Data Structure in Firebase
-![Screenshot 2024-12-03 103134](https://github.com/user-attachments/assets/3c8a6da4-fc28-4b66-8ff8-071ac32ab5ac)
-<br>
+
+
 ----
 ### Datastore screenshots<br>
  
