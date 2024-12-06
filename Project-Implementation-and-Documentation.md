@@ -70,9 +70,10 @@ This creates a reference to a Firestore document within the pins collection. The
 This query writes data to the document referenced by pinRef. If the document already exists, it will be overwritten with the new data. The pin object, which contains details like created_at, description, image, id, and title, is saved to the Firestore document.
 
 
+
 ----
 ### Datastore screenshots<br>
- 
+ ![Screenshot 2024-12-06 123839](https://github.com/user-attachments/assets/c28eda98-daba-43b9-b409-729b5ef9bc62)<br>
 ![Screenshot 2024-12-04 172026](https://github.com/user-attachments/assets/a679cd7a-7584-4f9f-b6a2-0410748e885b)
 
 ----
