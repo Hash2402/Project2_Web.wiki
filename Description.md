@@ -1,5 +1,4 @@
-# 2. Description
-----
+
 ## Github Commits and Isssues
 
 ### Commits for both frontend and backend repositories
